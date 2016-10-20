@@ -1,27 +1,30 @@
 Welcome to the Augustus-Gloomp Wiki!
 
-Project Vision:
+**Project Vision:**
 
 ***
+Executive Summary:
 
-Executive Summary
 The following Document Outlines the stages of our Development Project (Planning, Design, Iterations 1-3, Debug, Testing & Report) and outlines the distribution of the groups responsibilities being Paul Ryan as Product Owner, Carl Wilson as Team Leader and Harry Oblak as Team member. Consequence of not fulfilling these requirements outlined on the HD/D project description will be resolved by either the Product Owner or Team Leader depending on who it pertains to and failing a solution will be resolved by the Tudor. 
 Furthermore, it will show the requirements of the project such as user control and high score saving as well as considerations to potential delays such as risks associated with Time and Task Completion with appropriate mitigation strategies and Contingency Plans to adhere too. In addition, it shows the communication Platforms our group is likely to use such as skype, Facebook and Slack throughout the duration of our project and an expectation to check these ATLEAST once a day.
 
 Problem: 
 To pass the time whilst people are travelling to university/work and/or school. To provide the customer with entertainment and make money.
 
-Augustus Gloomp
+Augustus Gloomp:
+
 Augustus Gloomp is a game where the kid will eat as much food as he can. The kid starts off small and can’t eat food too big or else he will die, the weight of the kid will represent the score of the player. Other requirements of the game will be further explained later in this document.
 
 Initial architecture: 
 
 We will be using SwinGame as the framework for our project. 
 
-Coding standard 
+Coding standard:
+
 Microsoft visual studio - It is a coding standard already built into Xamarin and is what the whole group is familiar with.  It is uses a mixture of Pascal Case and Camel Case. 
 
-Coding language 
+Coding language:
+ 
 C# - C# is an object-orientation language that supports the concepts of encapsulation, inheritance and polymorphism. This will make programming Augustus Gloop very straight forward. It is also a programming language very familiar with the team.
 Scope/initial requirements: 
 Initial Requirements:
@@ -39,10 +42,12 @@ o   Option menu
 
 
 Cost estimation & Funding strategy:
+
 This project will require at least 4 hours per week of group work to complete. The total monetary cost of this project will be nil as free software will be used and there are no other costs involved in this project.
 
 
 Release plan:
+
 
  
 •	The planning Process will begin in week 5 and spread over two weeks. This will involve determining the requirements for the game, it’s users, Establishing group roles and group expectations.
