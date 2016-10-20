@@ -1,6 +1,9 @@
 Welcome to the Augustus-Gloomp Wiki!
 
-**# Project Vision:**
+Project Vision:
+
+***
+
 Executive Summary
 The following Document Outlines the stages of our Development Project (Planning, Design, Iterations 1-3, Debug, Testing & Report) and outlines the distribution of the groups responsibilities being Paul Ryan as Product Owner, Carl Wilson as Team Leader and Harry Oblak as Team member. Consequence of not fulfilling these requirements outlined on the HD/D project description will be resolved by either the Product Owner or Team Leader depending on who it pertains to and failing a solution will be resolved by the Tudor. 
 Furthermore, it will show the requirements of the project such as user control and high score saving as well as considerations to potential delays such as risks associated with Time and Task Completion with appropriate mitigation strategies and Contingency Plans to adhere too. In addition, it shows the communication Platforms our group is likely to use such as skype, Facebook and Slack throughout the duration of our project and an expectation to check these ATLEAST once a day.
